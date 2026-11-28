@@ -51,6 +51,8 @@ In addition to paper presentations, the conference features several Modelica tut
 
 ## Call for Papers
 
+The [offical call for papers](CallForPapers-Modelica&FMIPrague.pdf) is released!
+
 You are encouraged to submit a full paper of at least 4 pages, with a maximum of 10 pages, on the following topics:
 
 - Multi-engineering modeling and simulation with free or commercial Modelica libraries 
@@ -60,6 +62,8 @@ You are encouraged to submit a full paper of at least 4 pages, with a maximum of
 - Applications and new tool developments for the FMI for embedded Systems (eFMI) standard 
 - System Simulation as an integrative part of Model-based Systems Engineering (MBSE) 
 - Machine Learning and AI in system simulation 
+- FMI empowered workflows 
+- Novel tools with FMI and SSP support
 - Automotive applications
 - Applications in thermodynamic, energy systems  and building physics
 - Mechatronics and robotics applications
@@ -84,6 +88,10 @@ Each paper will be individually referenced by a DOI. For selected papers we aim 
 ### Best Paper Award
 
 The 17th International Modelica & FMI Conference will recognize the authors of the best paper for their outstanding academic quality and relevance to the conference. All accepted papers are automatically considered for this honorary award.
+
+### Library Award
+
+New Modelica libraries that are freely available and open-source can apply for the library award. We will honor the two best libraries with an on official award and prize money.
 
 ## Call for Industrial User Presentations
 
