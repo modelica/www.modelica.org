@@ -71,7 +71,7 @@ Dirk Zimmer on November 26, 2026 \
 <p style="text-align:center"><img src="300toolsFMI.png" alt="300 tools listed on the FMI tools page!" width="50%"></p>
 {{</rawhtml>}}
 
-The FMI Project is happy to celebrate the 300th tool listed on the [FMI tools page](https://fmi-standard.org/tools/)
+The FMI Project is happy to celebrate the 300th tool listed on the [FMI tools page](https://fmi-standard.org/tools/).
 There you can search and filter for tools w.r.t. name, FMI version (1.0, 2.0, 3.) support, CS vs. ME Support, Open Source vs. Commercial tools, Layered Standards support.
 
 Some statistics: 
@@ -79,8 +79,8 @@ Some statistics:
 - 274 tools supporting FMI 2.0, already 120 tools supporting FMI 3.0 (very fast growing!)
 - 215/158 tools supporting Co-Simulation FMUs (Import/Export), 95/61 supporting Model Exchange FMUs, 7/2 supporting Scheduled Execution FMUs
 - 280 tools supporting Windows, 200 Linux, 64 MacOS, 32 Source Code
-- 218 commercial, 81 open Source tools
-- 116 with Graphical User interface, 100 with Command Line Interface, 57 Libraries / Plug-Ins
+- 218 commercial, 81 open source tools
+- 116 tools with Graphical User interface, 100 with Command Line Interface, 57 Libraries / Plug-Ins
 - 12 tools supporting FMI-LS-BUS, 7 FMI-LS-DAE, 2 FMI-LS-REF, 2 FMI-LS-STRUCT, 2 FMI-LS-WASM, 10 FMI-LS-XCP
 
 Thanks to all tool vendors and open source projects that have contributed to that success!
