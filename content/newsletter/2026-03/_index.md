@@ -68,7 +68,7 @@ Dirk Zimmer on November 26, 2026 \
 #### Celebrating 300 Tools supporting FMI listed on the FMI Tools Page
 
 {{<rawhtml>}}
-<p style="text-align:center"><img src="300toolsFMI.png" alt="300 tools listed on the FMI tools page!" width="100%"></p>
+<p style="text-align:center"><img src="300toolsFMI.png" alt="300 tools listed on the FMI tools page!" width="50%"></p>
 {{</rawhtml>}}
 
 The FMI Project is happy to celebrate the 300th tool listed on the [FMI tools page](https://fmi-standard.org/tools/)
