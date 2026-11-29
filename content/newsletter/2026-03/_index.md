@@ -81,9 +81,9 @@ Some statistics:
 - 280 tools supporting Windows, 200 Linux, 64 MacOS, 32 Source Code
 - 218 commercial, 81 open Source tools
 - 116 with Graphical User interface, 100 with Command Line Interface, 57 Libraries / Plug-Ins
-- 12 tools suppoting FMI-LS-BUS, 7 FMI-LS-DAE, 2 FMI-LS-REF, 2 FMI-LS-STRUCT, 2 FMI-LS-WASM, 10 FMI-LS-XCP
+- 12 tools supporting FMI-LS-BUS, 7 FMI-LS-DAE, 2 FMI-LS-REF, 2 FMI-LS-STRUCT, 2 FMI-LS-WASM, 10 FMI-LS-XCP
 
-Thanks to all tool vendors and open source project that have contributed to that success!
+Thanks to all tool vendors and open source projects that have contributed to that success!
 
 #### Looking back at the American and Asian Modelica & FMI Conferences 2026
 
