@@ -10,7 +10,9 @@ title: Newsletter 2026-03
 
 # Modelica Association Newsletter 2026-03
 
-issued on November 30, 2026
+issued on December 1, 2026
+
+Not a subscriber yet? {{<subscribe "inline">}}.
 
 {{<toc>}}
 
@@ -216,7 +218,7 @@ As an alpha pre-release, the specification is published for review and prototype
 
 Read the [specification of this pre-release](https://modelica.github.io/fmi-ls-dae/v1.0.0-alpha.1/), the [current development version](https://modelica.github.io/fmi-ls-dae/main/), and the [paper on arXiv](https://arxiv.org/abs/2606.22544), which also reports successful tests in CasADi, Dymola, FMIOPT, fmusim, Simcenter Twin Activate, and MOO (the dynamic optimization tool of OpenModelica). The general concept of Layered Standards is described in [this paper](https://doi.org/10.3384/ecp204381).
 
-Many thanks to the whole working group and especially to the working group leaders Andreas Heuermann (Santa Anna Research Institute) and Joel Andersson (FMIOPT)!
+Many thanks to the whole working group and especially to the working group leaders Andreas Heuermann (Santa Anna IT Research Institute) and Joel Andersson (FMIOPT)!
 
 *This article is provided by Christian Bertsch for the [FMI Project](https://fmi-standard.org/)*
 
@@ -287,6 +289,8 @@ Thank you to our hosts, presenters, workshop organizers, reviewers, and sponsors
 ## Vendor news
 
 <!-- TODO: Vendor news -->
+
+![Modelon Logo](Modelon_Flat_RGB_300.png)
 
 ### New Agentic AI Capabilities in Modelon Impact Expand Access to Physics-Based Simulation
 
@@ -627,3 +631,5 @@ The example highlights how [combining AI with validated, Modelica-based system m
 *This article is provided by Lauren Caris ([Modelon](https://modelon.com/))*
 
 <!-- END Education news -->
+
+{{<subscribe>}}
