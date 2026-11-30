@@ -73,7 +73,8 @@ Please note that all your contributions are public from the beginning for anyone
 
 The `_index.md` file is pre-structured with the following sections. Paste your post in the matching one:
 
-- **Modelica Association** — news from the Modelica Association and its projects (FMI, SSP, DCP, eFMI, …)
+- **Modelica Association** — news from the Modelica Association and its projects (SSP, DCP, eFMI, …)
+- **FMI Project news** — news from the FMI Project (FMI standard, layered standards, tools, events), one post per topic
 - **Conferences and user meetings** — upcoming or recent events, workshops, and conferences
 - **Vendor news** — new versions of Modelica tools and commercial products
 - **News from libraries** — new or updated open-source Modelica libraries

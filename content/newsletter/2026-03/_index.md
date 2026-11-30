@@ -57,7 +57,7 @@ Dirk Zimmer on November 26, 2026 \
 
 ## Modelica Association
 
-<!-- TODO: news from the Modelica Association and its projects (FMI, SSP, DCP, eFMI, ...) -->
+<!-- TODO: news from the Modelica Association and its projects (SSP, DCP, eFMI, ...); FMI news go to the FMI Project news section -->
 
 ### eFMI® Project News
 
@@ -131,6 +131,8 @@ The project proposes LS-VVUQ, a draft layered standard for [Verification, Valida
 ## FMI Project news
 
 <!-- TODO: news from the FMI Project (FMI standard, layered standards, tools, events) -->
+
+![FMI Standard](FMI-logo.png)
 
 ### 300 tools supporting FMI
 
