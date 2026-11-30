@@ -501,7 +501,11 @@ Installers for Windows and Linux are on the [releases page](https://github.com/m
 - The **Pressure Mode** is now implemented in **Air Components**, with generic pressure drop models for all major air components. Pressure-driven air systems such as air handling units, ventilation networks and duct systems can be simulated, and new air valve models support flow balancing.
 - New **demo models couple HVACLib with the Buildings Library**, including borehole field models and Buildings Spawn / EnergyPlus thermal zone models.
 
-<!-- TODO: one image for this article; 3DShading.png, HVACLib_Building_EnergyPlus_1.png and SMArtInt+2.1.0eFMI.PNG were not uploaded with PR #375 -->
+<!-- TODO: images referenced in PR #375 but not uploaded; uncomment one once the file is delivered
+![HumanComfort 2.22.0 features](3DShading.png 'New detailed HumanComfort shading model for external objects')
+![HVAC Library 3.7.0 features](HVACLib_Building_EnergyPlus_1.png 'Coupling HVACLib Plant Model with Buildings Library Spawn of EnergyPlus Thermal Zone')
+![SMArtInt+ Library 2.1.0 features](SMArtInt+2.1.0eFMI.PNG 'Generation and integration of AI with SMArtInt+ 2.1.0')
+-->
 
 **ClaRa+ Library 1.10.0** for energy system simulation introduces a new AI subpackage that uses SMArtInt at three levels: surrogate AI models replace individual heat transfer correlations, represent entire components (e.g., the condenser in a CO2 vapour cycle), and model the entire steam cycle of a coal power plant based on a Balanced Neural ODE (BNODE). A new example, ClaRaPlus.Examples.VapourCycle_02, demonstrates a CO2 vapour cycle with simple control of the compressor and expansion valve.
 
