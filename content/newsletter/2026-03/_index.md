@@ -59,147 +59,6 @@ Dirk Zimmer on November 26, 2026 \
 
 <!-- TODO: news from the Modelica Association and its projects (FMI, SSP, DCP, eFMI, ...) -->
 
-### FMI Project News
-
-{{<rawhtml>}}
-<p style="text-align:center"><img src="FMI-logo.png" alt="FMI Standard" width="35%"></p>
-{{</rawhtml>}}
-
-#### Celebrating 300 Tools supporting FMI listed on the FMI Tools Page
-
-{{<rawhtml>}}
-<p style="text-align:center"><img src="300toolsFMI.png" alt="300 tools listed on the FMI tools page!" width="50%"></p>
-{{</rawhtml>}}
-
-The FMI Project is happy to celebrate the 300th tool listed on the [FMI tools page](https://fmi-standard.org/tools/).
-There you can search and filter for tools w.r.t. name, FMI version (1.0, 2.0, 3.) support, CS vs. ME Support, Open Source vs. Commercial tools, Layered Standards support.
-
-Some statistics: 
-
-- 274 tools supporting FMI 2.0, already 120 tools supporting FMI 3.0 (very fast growing!)
-- 215/158 tools supporting Co-Simulation FMUs (Import/Export), 95/61 supporting Model Exchange FMUs, 7/2 supporting Scheduled Execution FMUs
-- 280 tools supporting Windows, 200 Linux, 64 MacOS, 32 Source Code
-- 218 commercial, 81 open source tools
-- 116 tools with Graphical User interface, 100 with Command Line Interface, 57 Libraries / Plug-Ins
-- 12 tools supporting FMI-LS-BUS, 7 FMI-LS-DAE, 2 FMI-LS-REF, 2 FMI-LS-STRUCT, 2 FMI-LS-WASM, 10 FMI-LS-XCP
-
-Thanks to all tool vendors and open source projects that have contributed to that success!
-
-#### Looking back at the American and Asian Modelica & FMI Conferences 2026
-
-The Asian and American Modelica and FMI Conference in September and October 2026 showed high international interest and usage of FMI in China / Asia and the Americas!
-
-At the Asian Conference, FMI Project Leader Christian Bertsch gave an FMI beginners' tutorial (Material available on [GitHub](https://github.com/modelica/fmi-beginners-tutorial-2026)), and a Keynote "[15 Years Functional Mock-up Interface - a Journey from FMI 1.0 to 3.0 and the Road Ahead](https://fmi-standard.org/assets/literature/Asian_Modelica_and_FMI_Conference_2026/FMI_Keynote.pdf)" All the FMI related papers and presentations are listed on the [literature page](https://fmi-standard.org/literature/) of the FMI Project website.
-
-At the American Conference, the FMI-LS-DAE working group presented their paper "[Towards an FMI Layered Standard for DAE: Applications for Simulation and Optimization](https://arxiv.org/abs/2606.22544)", which won the best paper award. Congratulations to the whole author team! 
-All papers from the American Conference are available in the preliminary proceedings [on the conference website](https://modelica.org/events/american2026/).
-
-#### News on FMI Layered Standards
-
-##### FMI Layered Standard for Structured Data (FMI-LS-STRUCT) v1.0.0 Release
-
-The FMI Project is happy to announce the release of the FMI Layered Standard for Structured Data (FMI-LS-STRUCT) v1.0.0.
-
-{{<rawhtml>}}
-<p style="text-align:center"><img src="FMI-LS-STRUCT.png" alt="FMI-LS-STRCUT v1.0.0 Release" width="50%"></p>
-{{</rawhtml>}}
-
-This is the first release of the FMI Layered Standard for Structured Data (FMI-LS-STRUCT) on top of the FMI 3.0 Standard.
-
-It is focused on the definition of sampled maps:
-- Maps sampled on rectilinear grids
-- Maps sampled on irregular grids
-The specification of version 1.0.0 is published at https://fmi-standard.org/fmi-ls-struct/1.0.0/.
-
-Many thanks to the whole development team, and especially to the Working Group Leader Klaus Schuch!
-
-##### FMI Layered Standard for Network Communication (FMI-LS-BUS) Release Candidate v1.3.0-rc.1 
-
-The FMI project is happy to announce the publication of a Release Candidate 1 of the FMI Layered Standard for Network Communication (FMI-LS-BUS) v1.3.0-rc.1!
-
-{{<rawhtml>}}
-<p style="text-align:center"><img src="roadmap.svg" alt="FMI-LS-BUS Release Roadmap" width="75%"></p>
-{{</rawhtml>}}
-
-This version includes the common Physical Signal Abstraction that fits for all bus types and the Network Abstraction that currently supports CAN, CAN FD, CAN XL, FlexRay, Ethernet, and LIN. Please note that v1.3.0-rc.1 release contains also the new v1.2.0-rc.1 and v1.1.0-rc.3.
-
-Many thanks to the whole FMI-LS-BUS Working group (with members from Akkodis, Altair, AVL, Beckhoff Automation, Bosch, dSPACE, PMSF IT Consulting Pierre R. Mai, Siemens Digital Industries Software, tracetronic GmbH, Renault Group, and VECTOR Informatik) and especially to Benedikt Menne for the release work!
-
-Learn more here: https://github.com/modelica/fmi-ls-bus/ and https://github.com/modelica/fmi-ls-bus/releases/tag/v1.3.0-rc.1
-
-##### FMI-LS-BUS Presentation at HdT Software-in-the-Lopp 2026 Conference, Munich Dec 2/3 2026
-
-Members of the FMI Project will present and demonstrate the latest development of FMI-LS-BUS at the Software-in-the-Lopp 2026 Conference by Haus-der-Technic in Munich December 2/3 2026. More information [here](https://www.hdt.de/software-in-the-loop-2026-vv00014/)
-
-##### FMI-LS-BUS Web-Event 15.12.2026 15:00-17:00 CET
-
-The FMI Project will present and demonstrate the latest development w.r.t. FMI-LS-BUS in an online event that is open to the public.
-
-{{<rawhtml>}}
-<p style="text-align:center"><img src="FMI-LS-BUS-event.png" alt="FMI-LS-BUS Online Event" width="75%"></p>
-{{</rawhtml>}}
-
-You can register for free here: https://www.linkedin.com/events/7525648417478361090/
-
-##### Pre-Release of FMI Layered Standard for Differential-Algebraic Equations (FMI-LS-DAE) v1.0.0-alpha.1
-
-
-{{<rawhtml>}}
-<p style="text-align:center"><img src="FMI-LS-DAE.png" alt="FMI-LS-DAE v1.0.0-alpha pre-release" width="35%"></p>
-{{</rawhtml>}}
-
-The FMI Project is happy to announce the first alpha pre-release of the FMI Layered Standard for Differential-Algebraic Equations (FMI-LS-DAE), which allows FMI 3.0 Model Exchange FMUs to expose their model equations as a semi-explicit index-1 system of differential-algebraic equations (DAE) instead of an ordinary differential equation (ODE) system.
-
-Many thanks to the whole working group and especially to the working group leaders Andreas Heuermann (Santa Anna Research Institute) and Joel Andersson (FMIOPT)!
-
-Summary: In addition to the continuous states of FMI 3.0 Model Exchange, this layered standard introduces algebraic variables and the corresponding residual equations, which are solved by the importer instead of inside the FMU. The additional information is described in the layered standard manifest file, which is part of the FMU archive, so that no extension of the FMI 3.0 C API is needed. A structural parameter declared by the FMU lets the importer switch between the classical ODE mode and the new DAE mode, which keeps such FMUs usable by importers that do not support this layered standard.
-
-Key features:
-*   A layered standard manifest stored inside the FMU at /extra/org.fmi-standard.fmi-ls-dae/fmi-ls-manifest.xml, defined by the XML schema fmi3LayeredStandardDaeManifest.xsd.
-    Declaration of the algebraic variables and of the residual equations of the DAE in the manifest, together with the model structure and the dependencies of outputs, continuous state derivatives, event indicators and residuals. The dependency information preserves the sparsity of the DAE system, which is lost in the corresponding reduced ODE system.
-*   A structural parameter `enableDAEModeParameter` that switches the FMU between ODE mode and DAE mode. An FMU implementing this layered standard is at the same time a valid FMI 3.0 Model Exchange ODE FMU and defaults to ODE mode, so that importers that do not support this layered standard can use it unchanged.
-    No extension of the FMI 3.0 C API is required. Algebraic variables and residuals are exchanged through the existing FMI 3.0 getter and setter functions.
-
-Exporting a model in DAE form addresses a number of long-standing issues:
-
-*   Models can be exported without internal index reduction, which can improve accuracy through better handling of drift.
-*    Local nonlinear solvers inside the FMU become unnecessary, avoiding mismatches between local and global error tolerances.
-*    The sparsity of the original equation system is preserved instead of being lost during the reduction to an ODE, which allows importers to exploit sparsity for better performance.
-*    The cost of the symbolic DAE-to-ODE transformation is avoided, which is particularly relevant for very large models, such as simulation models representing power grids on a national or larger scale.
-
-For the full picture please check out the preprint of our paper “Towards an FMI Layered Standard for DAE: Applications for Simulation and Optimization”, presented at the American Modelica and FMI Conference 2026, on arXiv: https://arxiv.org/abs/2606.22544. It also reports successful tests in the following tools: CasADi, Dymola, FMIOPT, fmusim, Simcenter Twin Activate, and MOO (the dynamic optimization tool of OpenModelica).
-
-As an alpha pre-release, the specification is published for review and for prototype implementations, and it is still subject to change before the v1.0.0 release. Known limitations of this version are the restriction to semi-explicit index-1 DAEs, the consistent initialization in DAE mode, and the handling of discontinuities and events, which the working group is actively discussing. Feedback from tool vendors and users is very welcome and is best provided as an issue in the FMI-LS-DAE GitHub repository.
-
-You can inspect the specification of this pre-release here: https://modelica.github.io/fmi-ls-dae/v1.0.0-alpha.1/ and the current development version here: https://modelica.github.io/fmi-ls-dae/main/
-
-For the general concept of Layered Standards to the FMI Standards see this paper: https://doi.org/10.3384/ecp204381
-
-Learn more on the Release page on Github.
-
-##### FMI Layered Standard WASM (FMI-LS-WASM) draft
-
-{{<rawhtml>}}
-<p style="text-align:center"><img src="FMI-LS-WASM.png" alt="FMI-LS-WASM Draft" width="35%"></p>
-{{</rawhtml>}}
-
-
-In recent time Web Assembly (WASM) has attracted a lot of interest due to the full portability and memory safety through inherent sandboxing. These features are also particularly interesting for FMI.
-
-A working group led by Pierre Mai (PMSF IT Conuslting) and Torsten Sommer (Dassault Systems) within the FMI Project has created a first prototype draft for Web Assembly support of in FMI in the form of a Layered Standard, based on the Functional Mock-up Interface 3.0 standard for the exchange of simulation models. It presents a mapping of the FMI 3.0 C API to the WebAssembly Component Model interface description language (WIT).
-
-Note that this draft is being worked on actively, and thus is subject to change without notice.
-
-The FMI 3.0 Layered Standard WebAssembly is currently maintained on GitHub and is published here: https://github.com/modelica/fmi-ls-wasm
-
-Also included are examples show-casing the WIT definitions, using Rust, C and WAT implementations.
-
-First prototypes are already in development and used to evaluate and benchmark the different concepts that are being discussed.
-
-*This article is provided by Christian Bertsch for the [FMI Project](https://fmi-standard.org/)*
-
----
-
 ### eFMI® Project News
 
 #### eFMI® Standard 1.0.0 Beta 2 released
@@ -262,6 +121,116 @@ The project proposes LS-VVUQ, a draft layered standard for [Verification, Valida
 *This article is provided by Oliver Lenord (OpenSCALING project leader)*
 
 <!-- END Modelica Association -->
+
+{{<rawhtml>}}
+<div class="masthead-followup-icon d-inline-block mt-5">
+    <i class="fa-solid fa-cubes" style="font-size:50px"></i>
+</div>
+{{</rawhtml>}}
+
+## FMI Project news
+
+<!-- TODO: news from the FMI Project (FMI standard, layered standards, tools, events) -->
+
+### 300 tools supporting FMI
+
+![300 tools listed on the FMI tools page](300toolsFMI.png)
+
+The FMI Project is happy to celebrate the 300th tool listed on the [FMI tools page](https://fmi-standard.org/tools/). There you can search and filter tools by name, FMI version (1.0, 2.0, 3.0), Co-Simulation vs. Model Exchange support, open source vs. commercial, and Layered Standards support.
+
+Some statistics:
+
+- 274 tools supporting FMI 2.0, already 120 tools supporting FMI 3.0 (very fast growing!)
+- 215/158 tools supporting Co-Simulation FMUs (import/export), 95/61 supporting Model Exchange FMUs, 7/2 supporting Scheduled Execution FMUs
+- 218 commercial, 81 open source tools
+- 12 tools supporting FMI-LS-BUS, 7 FMI-LS-DAE, 2 FMI-LS-REF, 2 FMI-LS-STRUCT, 2 FMI-LS-WASM, 10 FMI-LS-XCP
+
+Thanks to all tool vendors and open source projects that have contributed to that success!
+
+*This article is provided by Christian Bertsch for the [FMI Project](https://fmi-standard.org/)*
+
+### FMI at the Asian and American Modelica & FMI Conferences 2026
+
+The Asian and American Modelica & FMI Conferences in September and October 2026 showed high international interest and usage of FMI in China / Asia and the Americas!
+
+At the Asian Conference, FMI Project Leader Christian Bertsch gave an FMI beginners' tutorial (material available on [GitHub](https://github.com/modelica/fmi-beginners-tutorial-2026)) and the keynote "[15 Years Functional Mock-up Interface - a Journey from FMI 1.0 to 3.0 and the Road Ahead](https://fmi-standard.org/assets/literature/Asian_Modelica_and_FMI_Conference_2026/FMI_Keynote.pdf)".
+
+At the American Conference, the FMI-LS-DAE working group presented their paper "[Towards an FMI Layered Standard for DAE: Applications for Simulation and Optimization](https://arxiv.org/abs/2606.22544)", which won the best paper award. Congratulations to the whole author team!
+
+All FMI related papers and presentations are listed on the [literature page](https://fmi-standard.org/literature/) of the FMI Project website; the preliminary proceedings of the American Conference are [on the conference website](https://modelica.org/events/american2026/).
+
+*This article is provided by Christian Bertsch for the [FMI Project](https://fmi-standard.org/)*
+
+### FMI-LS-STRUCT v1.0.0 released
+
+![FMI-LS-STRUCT v1.0.0 release](FMI-LS-STRUCT.png)
+
+The FMI Project is happy to announce the release of the FMI Layered Standard for Structured Data (FMI-LS-STRUCT) v1.0.0, the first release of this layered standard on top of FMI 3.0.
+
+It is focused on the definition of sampled maps:
+
+- maps sampled on rectilinear grids
+- maps sampled on irregular grids
+
+The specification is published at [fmi-standard.org/fmi-ls-struct/1.0.0](https://fmi-standard.org/fmi-ls-struct/1.0.0/).
+
+Many thanks to the whole development team, and especially to the Working Group Leader Klaus Schuch!
+
+*This article is provided by Christian Bertsch for the [FMI Project](https://fmi-standard.org/)*
+
+### FMI-LS-BUS v1.3.0-rc.1 and two upcoming events
+
+![FMI-LS-BUS release roadmap](FMI-LS-BUS-roadmap.svg)
+
+The FMI Project is happy to announce Release Candidate 1 of the FMI Layered Standard for Network Communication (FMI-LS-BUS) v1.3.0. It includes the common Physical Signal Abstraction that fits all bus types and the Network Abstraction that currently supports CAN, CAN FD, CAN XL, FlexRay, Ethernet, and LIN. The release also contains the new v1.2.0-rc.1 and v1.1.0-rc.3. Learn more in the [repository](https://github.com/modelica/fmi-ls-bus/) and on the [release page](https://github.com/modelica/fmi-ls-bus/releases/tag/v1.3.0-rc.1).
+
+Many thanks to the whole FMI-LS-BUS working group (with members from Akkodis, Altair, AVL, Beckhoff Automation, Bosch, dSPACE, PMSF IT Consulting Pierre R. Mai, Siemens Digital Industries Software, tracetronic GmbH, Renault Group, and VECTOR Informatik) and especially to Benedikt Menne for the release work!
+
+The latest development of FMI-LS-BUS will be presented and demonstrated at two events:
+
+![FMI-LS-BUS online event, 15 December 2026](FMI-LS-BUS-event.png)
+
+- **December 2-3, 2026, Munich:** [Software-in-the-Loop 2026 conference](https://www.hdt.de/software-in-the-loop-2026-vv00014/) by Haus der Technik
+- **December 15, 2026, 15:00-17:00 CET, online:** a web event open to the public; [register for free](https://www.linkedin.com/events/7525648417478361090/)
+
+*This article is provided by Christian Bertsch for the [FMI Project](https://fmi-standard.org/)*
+
+### FMI-LS-DAE v1.0.0-alpha.1 pre-release
+
+![FMI-LS-DAE v1.0.0-alpha.1 pre-release](FMI-LS-DAE.png)
+
+The FMI Project is happy to announce the first alpha pre-release of the FMI Layered Standard for Differential-Algebraic Equations (FMI-LS-DAE), which allows FMI 3.0 Model Exchange FMUs to expose their model equations as a semi-explicit index-1 system of differential-algebraic equations (DAE) instead of an ordinary differential equation (ODE) system.
+
+In addition to the continuous states of FMI 3.0 Model Exchange, the layered standard introduces algebraic variables and the corresponding residual equations, which are solved by the importer instead of inside the FMU. They are declared, together with their dependencies, in the layered standard manifest file inside the FMU archive, so no extension of the FMI 3.0 C API is needed. A structural parameter lets the importer switch between the classical ODE mode and the new DAE mode; the FMU defaults to ODE mode and stays usable by importers that do not support this layered standard.
+
+Exporting a model in DAE form addresses a number of long-standing issues:
+
+- models can be exported without internal index reduction, which can improve accuracy through better handling of drift
+- local nonlinear solvers inside the FMU become unnecessary, avoiding mismatches between local and global error tolerances
+- the sparsity of the original equation system is preserved, which importers can exploit for better performance
+- the cost of the symbolic DAE-to-ODE transformation is avoided, which is particularly relevant for very large models such as national-scale power grids
+
+As an alpha pre-release, the specification is published for review and prototype implementations and is still subject to change. Known limitations are the restriction to semi-explicit index-1 DAEs, consistent initialization in DAE mode, and the handling of discontinuities and events. Feedback is very welcome as an issue in the [FMI-LS-DAE GitHub repository](https://github.com/modelica/fmi-ls-dae).
+
+Read the [specification of this pre-release](https://modelica.github.io/fmi-ls-dae/v1.0.0-alpha.1/), the [current development version](https://modelica.github.io/fmi-ls-dae/main/), and the [paper on arXiv](https://arxiv.org/abs/2606.22544), which also reports successful tests in CasADi, Dymola, FMIOPT, fmusim, Simcenter Twin Activate, and MOO (the dynamic optimization tool of OpenModelica). The general concept of Layered Standards is described in [this paper](https://doi.org/10.3384/ecp204381).
+
+Many thanks to the whole working group and especially to the working group leaders Andreas Heuermann (Santa Anna Research Institute) and Joel Andersson (FMIOPT)!
+
+*This article is provided by Christian Bertsch for the [FMI Project](https://fmi-standard.org/)*
+
+### FMI-LS-WASM draft: FMUs with WebAssembly binaries
+
+![FMI-LS-WASM draft](FMI-LS-WASM.png)
+
+WebAssembly (WASM) has attracted a lot of interest due to its full portability and its memory safety through inherent sandboxing. These features are particularly interesting for FMI.
+
+A working group led by Pierre Mai (PMSF IT Consulting) and Torsten Sommer (Dassault Systèmes) has created a first prototype draft for WebAssembly support in FMI in the form of a Layered Standard based on FMI 3.0. It presents a mapping of the FMI 3.0 C API to the WebAssembly Component Model interface description language (WIT), with examples showcasing the WIT definitions in Rust, C and WAT.
+
+The draft is maintained [on GitHub](https://github.com/modelica/fmi-ls-wasm). It is being worked on actively and is subject to change without notice; first prototypes are already used to evaluate and benchmark the concepts under discussion.
+
+*This article is provided by Christian Bertsch for the [FMI Project](https://fmi-standard.org/)*
+
+<!-- END FMI Project news -->
 
 {{<rawhtml>}}
 <div class="masthead-followup-icon d-inline-block mt-5">
