@@ -491,41 +491,26 @@ Installers for Windows and Linux are on the [releases page](https://github.com/m
 *This article is provided by Mike Dempsey ([M Dempsey Ltd](https://dempsey.me.uk/))*
 
 ### XRG Simulation - Fall news
-![XRG Logo](XRG_Logo_2015_4c_212.png 'XRG Logo')
 
-#### Modelica Library Announcements
+![XRG Logo](XRG_Logo_2015_4c_212.png 'XRG Logo')
 
 **HumanComfort Library 2.22.0** provides a new shading model for external objects. The advanced 3D external shading calculation defines arbitrary 3D geometries like adjacent buildings. A dynamic sun tracking model calculates exact shadow projections based on continuous solar azimuth and elevation.
 
-<!-- TODO: image 3DShading.png was not uploaded with PR #375 -->
+**HVAC Library 3.7.0** introduces new capabilities for the simulation of advanced HVAC and energy systems:
 
-**HVAC Library 3.7.0** introduces powerful new capabilities for the simulation of advanced HVAC and energy systems:
+- The **Pressure Mode** is now implemented in **Air Components**, with generic pressure drop models for all major air components. Pressure-driven air systems such as air handling units, ventilation networks and duct systems can be simulated, and new air valve models support flow balancing.
+- New **demo models couple HVACLib with the Buildings Library**, including borehole field models and Buildings Spawn / EnergyPlus thermal zone models.
 
-- The new **Pressure Mode** is now implemented in **Air Components**. Following the introduction of pressure-based modeling in liquid systems, the same efficient approach is now available for air-side components. The implementation includes **generic pressure drop models** for all major air components, enabling the simulation of **pressure-driven air systems** such as air handling units, ventilation networks, and duct systems. Air mass flows can now be coupled directly to pressure losses, allowing realistic flow distribution and control behavior with minimal modeling effort. In addition, new air valve models support flow balancing and pressure-dependent branch flow splitting.
+<!-- TODO: one image for this article; 3DShading.png, HVACLib_Building_EnergyPlus_1.png and SMArtInt+2.1.0eFMI.PNG were not uploaded with PR #375 -->
 
-- New **Demo Models for coupling HVACLib and Buildings Library** demonstrate how HVACLib plant systems can be integrated with advanced building and thermal zone models from the Modelica Buildings Library. The examples include coupling with borehole field models as well as **Buildings Spawn / EnergyPlus thermal zone models**, enabling detailed co-simulation of HVAC systems and dynamic building behavior. These demo models provide a practical starting point for combined plant-and-building simulations and showcase seamless interoperability between the two libraries.
+**ClaRa+ Library 1.10.0** for energy system simulation introduces a new AI subpackage that uses SMArtInt at three levels: surrogate AI models replace individual heat transfer correlations, represent entire components (e.g., the condenser in a CO2 vapour cycle), and model the entire steam cycle of a coal power plant based on a Balanced Neural ODE (BNODE). A new example, ClaRaPlus.Examples.VapourCycle_02, demonstrates a CO2 vapour cycle with simple control of the compressor and expansion valve.
 
-<!-- TODO: image HVACLib_Building_EnergyPlus_1.png was not uploaded with PR #375 -->
+**SMArtIntPlus 2.1.0** introduces enhancements for AI model generation, dataset sampling and tool compatibility:
 
-**ClaRa+ Library 1.10.0** for energy system simulation introduces new capabilities for AI-based modeling and vapour cycle simulation:
-
-- This release introduces a new AI subpackage, demonstrating the integration of artificial intelligence models in Modelica simulation tools using SMArtInt at three levels: replacing individual heat transfer correlations with surrogate AI models, representing entire components (e.g., the condenser in a CO2 vapour cycle) with surrogate AI models, and a surrogate model of the entire steam cycle of a coal power plant based on a Balanced Neural ODE (BNODE).
-
-- A new example, ClaRaPlus.Examples.VapourCycle_02, demonstrates a CO2 vapour cycle with simple control of the compressor and expansion valve.
-
-Together, these enhancements expand ClaRa+'s capabilities towards AI-assisted simulation, combining traditional physical modeling with data-driven surrogate models to support more efficient and flexible energy system simulations.
-
-**SMArtIntPlus 2.1.0** introduces significant enhancements for AI model generation, continuous dataset sampling, and expanded simulation environment compatibility:
-
-- **eFMI Model Generator**: A new generator for creating eFMI-compliant Modelica models based on the `eFMI.NeuralNetworks` library. It allows importing neural networks directly from **TensorFlow Lite (TFLite)** and **ONNX** formats, generating pure, standalone Modelica code with network weights embedded as model parameters. The generated models are completely independent of external runtime libraries and offer full portability across simulation tools.
-
-<!-- TODO: image SMArtInt+2.1.0eFMI.PNG was not uploaded with PR #375 -->
-
-- **Spline-Based Data Generator**: The Data Generator is extended with optional spline interpolation for dynamic Latin Hypercube Sampling (LHS). Instead of discrete sampling points, it provides continuous function trajectories and their corresponding derivatives while strictly preserving the original LHS points, enabling smooth and realistic excitation for dynamic training scenarios.
-
-- **Modelon Impact Compatibility & Headless Execution**: Comprehensive compatibility improvements across all tools (**Data Generator**, **Network Generator**, and **Model Generator**) for **Modelon Impact**. This ensures robust, server-based and headless execution, improved FMU export and result handling, and fully updated documentation for seamless cloud workflows.
-
-- **Advanced Inference & Batched RNNs**: Enhanced neural network runtime support including batched and stateful RNN architectures (`sRNNs`), GPU-accelerated inference with ONNX Runtime I/O Binding, delay loading for external dependencies, and configurable simulation result verbosity via the new `showDetails` parameter.
+- **eFMI Model Generator**: creates eFMI-compliant Modelica models based on the `eFMI.NeuralNetworks` library, importing neural networks from **TensorFlow Lite (TFLite)** and **ONNX** and generating standalone Modelica code with the network weights as model parameters.
+- **Spline-Based Data Generator**: optional spline interpolation for dynamic Latin Hypercube Sampling (LHS) provides continuous trajectories and their derivatives while preserving the original LHS points.
+- **Modelon Impact Compatibility & Headless Execution** across the Data Generator, Network Generator and Model Generator.
+- **Advanced Inference & Batched RNNs**: batched and stateful RNN architectures and GPU-accelerated inference with ONNX Runtime.
 
 *This article is provided by Stefan Wischhusen ([XRG Simulation GmbH](https://xrg-simulation.de/en))*
 
@@ -545,82 +530,29 @@ In the [ITEA OpenSCALING](https://openscaling.org/) research project, Modiator s
 
 #### Modelica Requirements library redesigned and released
 
-The Modelica Requirements library has been redesigned and is now public on github: [Requirements](https://github.com/MBILLC/Requirements/).
-The library allows to execute requirements as Modelica- or FMI models and verify whether requirements are fullfilled, manually or in a fullyautomated manner. 
+The Modelica Requirements library has been redesigned and is now public on GitHub: [Requirements](https://github.com/MBILLC/Requirements/). The library executes requirements as Modelica or FMI models and verifies whether they are fulfilled, manually or in a fully automated manner. The main changes:
 
-In its predecessor, Modelica_Requirements, each requirement was a hand-written model simulated together with the plant. This had three drawbacks: 
-the checks slowed the solver on complex models (up to 9x in our measurements), events in the requirement models could slightly change the plant 
-results, and a requirement that was never exercised during a run gave no diagnostic saying so.
-
-![Requirement report](ViolatedRequirement.png "Report section of a violated requirement")
-
-##### The Main Changes and Improvements
-
-- **Two runs, one file:** the plant is simulated by itself, its signals are stored as a Modelica-Association standardized [CSV file](https://github.com/modelica/ma-hs-csv), and 
-  the generated check models read that file. Any Modelica, FMI or SSP tool can be the source tool for the plant simulation. The plant is no longer perturbed by the checks.
-- **Four-valued logic inside, three-valued verdicts outside:** violated, untested (with a reason), satisfied, or undefined. This implements the design principles from the CRML language
-  designed in the ITEA EMBrACE EU project. 
-- **A margin on every check,** in units of the requirement's tolerance, so "barely satisfied" is no longer the same as "satisfied with room to spare". 
-  The margin shows how far, and in which direction, the design must change.
+- **Two runs, one file:** the plant is simulated by itself, its signals are stored as a Modelica-Association standardized [CSV file](https://github.com/modelica/ma-hs-csv), and the generated check models read that file. Any Modelica, FMI or SSP tool can be the source tool, and the plant is no longer perturbed or slowed down by the checks.
+- **Verdicts:** violated, untested (with a reason), satisfied, or undefined, following the design principles of the CRML language.
+- **A margin on every check,** in units of the requirement's tolerance. The margin shows how far, and in which direction, the design must change.
 - **New checks:** step-response metrics, eigenvalue checks over a linearization, steady-state requirements and violation statistics for long runs.
-- **Every example builds and simulates** in Modelon Impact, Dymola, and OpenModelica.
-- **Validation reports:** Detailed validation reports are built as html-websites or linked Jupyter notebooks.  
-  Runs can be compared against a baseline, with changes highlighted, so requirements validation fits into CI/CD workflows.  
+- **Validation reports** are built as HTML websites or linked Jupyter notebooks. Runs can be compared against a baseline, so requirements validation fits into CI/CD workflows.
 
 ![Requirement report](Margin-output.png "Margin plot showing exact timing and degree of requirement violation")
 
-##### Why Now?
-
-Agentic AI makes it practical to connect requirements and simulation far more tightly. MBI is developing a toolchain that links systems engineering artifacts 
-(requirements in natural language or SysMLv2) with Modelica models. The agent connects model variables to requirement terms and checks that the vocabulary and used terms are 
-fully covered by the written rules. To test the complete toolchain, request a demo and evaluation at hubertus.tummescheit@modelbased.cloud.
-
-##### What else is new?
-
-[StrictDoc](https://github.com/strictdoc-project/strictdoc) is a Python-based open-source tool for technical documentation and requirements management. It is 
-very useful for teams that need to work with requirements without being tied to a traditional requirements management tool. It can also be used in combination 
-with requirements management tools via import and export of ReqIF. It now has full support for Modelica classes and components, developed by MBI. This opens new possibilities for the better 
-integration of requirements and Model Based Design with Modelica, FMI and SSP. Requirements and their unique IDs can be linked to classes, components and arbitrary code sections. 
-
-##### License and compatibility
-
-It remains a derivative of Modelica_Requirements 0.7.1 under the BSD 3-Clause license. Almost all models from the 0.7.1 release still run unchanged, however, conformance to 
-the Modelica specification is improved, as well as tool compatibility. 
-
-The README explains the reasoning behind the redesign. Feedback and issues are welcome. 
+Every example builds and simulates in Modelon Impact, Dymola, and OpenModelica. The library remains a derivative of Modelica_Requirements 0.7.1 under the BSD 3-Clause license, and almost all models from the 0.7.1 release still run unchanged. MBI has also added full support for Modelica classes and components to [StrictDoc](https://github.com/strictdoc-project/strictdoc), an open-source tool for requirements management, so requirements and their unique IDs can be linked to classes, components and arbitrary code sections.
 
 #### New RotorDynamics Library available
 
-RotorDynamics models rotating machinery as shaft lines: rotors with lateral (transverse)
-flexibility, gyroscopic coupling and torsional compliance, carried on rolling, plain and
-hydrodynamic bearings in elastic housings, and coupled through gear meshes of every common
-family: spur and helical (external and internal), double-helical, rack and pinion, straight and
-spiral bevel, hypoid, crossed-helical and worm. A complete planetary stage, with a rigid or flexible
-ring, is one component. The excitations a condition-monitoring study needs are part of the library:
-rotor unbalance, rolling-bearing faults, gear tooth damage, mesh-stiffness variation, transmission error and
-coupling misalignment. Friction and losses are included, with lubricated tooth friction available
-from the oil's viscosity. Any model can be viewed in 3-D, gears included. 
+RotorDynamics models rotating machinery as shaft lines: rotors with lateral (transverse) flexibility, gyroscopic coupling and torsional compliance, carried on rolling, plain and hydrodynamic bearings in elastic housings, and coupled through gear meshes of every common family, including a complete planetary stage. The excitations a condition-monitoring study needs are part of the library: rotor unbalance, rolling-bearing faults, gear tooth damage, mesh-stiffness variation, transmission error and coupling misalignment.
 
 ![Planetary Gearbox](PlanetaryGearbox-transparent.webp "3-D visualization for planetary gearboxes")
 
-The library models rotating machinery for fault detection and diagnosis. It includes the typical fault conditions of every component 
-it contains. The models are deliberately simpler than a full multibody model that resolves each bearing ball: this reduces the computational
-effort by at least an order of magnitude without any disadvantage for diagnostics. 
+The models are deliberately simpler than a full multibody model that resolves each bearing ball: this reduces the computational effort by at least an order of magnitude without any disadvantage for diagnostics. The library was developed following the Credible Simulation Process. Every physical phenomenon in the library has been validated, and the validation evidence ships with the library. All simulations run in Modelon Impact and other Modelica tools; only the 3-D visualization requires Modelon Impact custom functions.
 
-It was developed following the Credible Simulation Process, which originated in the SET Level project and is now maintained and extended in the prostep ivip SmartSE project. 
-Every physical phenomenon in the library has been validated, and the validation evidence ships with the library. The bearing and planetary gear 
-fault models are validated against publicly available measurement data. Most other models are validated against the canonical German reference
-for gear design (Niemann/Winter Maschinenelemente, volumes 2 and 3). 
+More details about the library can be found on [MBI's website](https://modelbased.cloud/libraries/rotordynamics/).
 
-
-![Validation Testrig](ims_rig.png "One of the vibration validation test rigs of the library")
-
-Because the evidence is part of the library, AI agents can read the evidence and deduce permitted usages from it, which makes it easy to apply the library to realistic industrial problems. 
-Matching agent skills and Credible Simulation Process tools are included and reduce the time and effort for verifying and validating your own models.
-Development and thorough testing were done in Modelon Impact. All simulations also run in other Modelica tools; 
-only the 3-D visualization requires Modelon Impact custom functions.
-
-More details about the library can be found on [MBI's website](https://modelbased.cloud/libraries/rotordynamics/) 
+*This article is provided by Hubertus Tummescheit ([Model Based Innovation](https://modelbased.cloud/))*
 
 ### Rumoca 0.11 and user group meeting
 
