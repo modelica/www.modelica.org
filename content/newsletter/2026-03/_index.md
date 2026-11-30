@@ -440,7 +440,6 @@ Questions and feedback are welcome at [contact@ode.plus](mailto:contact@ode.plus
 
 <!-- END Vendor news -->
 
-<!-- No news from libraries
 {{<rawhtml>}}
 <div class="masthead-followup-icon d-inline-block mt-5">
     <i class="fa-solid fa-book" style="font-size:50px"></i>
@@ -448,7 +447,8 @@ Questions and feedback are welcome at [contact@ode.plus](mailto:contact@ode.plus
 {{</rawhtml>}}
 
 ## News from libraries
--->
+
+<!-- END News from libraries -->
 
 {{<rawhtml>}}
 <div class="masthead-followup-icon d-inline-block mt-5">
