@@ -69,6 +69,10 @@ Please note that all your contributions are public from the beginning for anyone
 
 [Subscribe to the Newsletter Contributors mailing list](http://eepurl.com/dpvIVP), so we would let you know, when the next newsletter is being prepared.
 
+### Schedule for 2027
+
+Three issues are planned for 2027. The deadlines for contributions are **Friday, February 26** (spring issue), **Friday, June 25** (summer issue) and **Friday, October 29** (fall issue). Each issue is published in the week following its deadline. A call for contributions is sent about four weeks ahead of each deadline.
+
 ### Newsletter sections
 
 The `_index.md` file is pre-structured with the following sections. Paste your post in the matching one:
