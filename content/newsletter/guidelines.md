@@ -71,7 +71,7 @@ Please note that all your contributions are public from the beginning for anyone
 
 ### Schedule for 2027
 
-Three issues are planned for 2027. The deadlines for contributions are **Friday, February 26** (spring issue), **Friday, June 25** (summer issue) and **Friday, October 29** (fall issue). Each issue is published in the week following its deadline. A call for contributions is sent about four weeks ahead of each deadline.
+Three issues are planned for 2027. The deadlines for contributions are **Friday, February 26** (spring issue), **Friday, June 25** (summer issue) and **Friday, October 29** (fall issue). Each issue is published in the week following its deadline. A call for contributions is sent about two weeks ahead of each deadline.
 
 ### Newsletter sections
 
