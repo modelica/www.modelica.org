@@ -4,13 +4,12 @@
 # Modelica & FMI Conference series
 
 ### Upcoming Conferences
-
-- [**American Modelica & FMI Conference 2026**](/events/american2026/), Oct 12-14, 2026 in Atlanta, USA by [NAMUG](https://namug.org/) and [Modelica Association](/association/)
-- [**Asian Modelica & FMI Conference 2026**](/events/asian2026/), Sep 21-22, 2026 in Hangzhou, China by [Beihang University](https://www.buaa.edu.cn/en/), [Nanjing Yuansi SimTek Co.](https://www.yuansi.com), and [Modelica Association](https://modelica.org)
 - [**17th International Modelica & FMI Conference**](/events/modelica2027/), Sep 20-22, 2027 in Prague, Czech Republic by [CSKI](http://cski.cz) and [Modelica Association](https://modelica.org)
 
 ### Recent Conferences 
 
+- [**American Modelica & FMI Conference 2026**](/events/american2026/), Oct 12-14, 2026 in Atlanta, USA by [NAMUG](https://namug.org/) and [Modelica Association](/association/)
+- [**Asian Modelica & FMI Conference 2026**](/events/asian2026/), Sep 21-22, 2026 in Hangzhou, China by [Beihang University](https://www.buaa.edu.cn/en/), [Nanjing Yuansi SimTek Co.](https://www.yuansi.com), and [Modelica Association](https://modelica.org)
 - [**American Modelica Conference 2024**](/events/american2024/), Oct 14-16, 2024 in Storrs, USA by [University of Connecticut](https://www.uconn.edu)
 - [**Asian Modelica Conference 2024**](/events/asian2024/), Dec 12-13, 2024 in Jeju Island, South Korea by [iVH](https://www.ivh-simulation.com) and [Modelica Association](https://www.modelica.org)
 - [**16th International Modelica & FMI Conference**](/events/modelica2025/), Sep 8-10, 2025 in Lucerne, Switzerland by [Lucerne University of Applied Sciences and Arts (HSLU)](https://www.hslu.ch) and [Modelica Association](https://www.modelica.org)
