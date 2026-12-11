@@ -49,6 +49,13 @@ In addition to paper presentations, the conference features several Modelica tut
 |September 23, 2027 | Post Conference Meeting: Public Modelica & FMI Design and Advisory Meeting  (not included in conference registration)|
 |September 24, 2027 | Internal Post Conference Meeting: Modelica & FMI Design, Modelica Association and MAP members only |
 
+## Registration
+
+- [The Registration and Payment](registration)
+- [Visa Requirements & Invitation Letter](visarequirements)
+
+The registration for the 17th International Modelica & FMI Conference is handled by Milena Zeithamlova, Action M Agency, conference organizer authorized by Modelica Association.
+
 ## Call for Papers
 
 The [offical call for papers](CallForPapers-Modelica&FMIPrague.pdf) is released!
@@ -120,7 +127,7 @@ Please note that tutorials must involve hands-on activities and cannot be limite
 {{<rawhtml>}}
 <div class="row row-cols-2 row-cols-md-4 g-4">
    <div class="col">
-    <a href="https://www.wolfram.com/index.en.html?source=footer" target="_blank" style="pointer-events: auto;">
+    <a href="https://www.wolfram.com/" target="_blank" style="pointer-events: auto;">
       <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
         <img src="images/WolframResearch.svg" alt="Wolfram Research"/>
       </div>
@@ -129,6 +136,17 @@ Please note that tutorials must involve hands-on activities and cannot be limite
  </div>
 {{</rawhtml>}}
 
+{{<rawhtml>}}
+<div class="row row-cols-2 row-cols-md-4 g-4">
+   <div class="col">
+    <a href="https://www.asam.net/" target="_blank" style="pointer-events: auto;">
+      <div class="d-flex justify-content-center align-items-center bg-light rounded-3" style="height: 8rem; padding: 1rem">
+        <img src="images/Asam_Logo_RGB_transparent.png" alt="ASAM - Standardization for Automotive Development"/>
+      </div>
+    </a>
+  </div>
+ </div>
+{{</rawhtml>}}
 ### Call for Sponsors
 
 The Modelica Association and the local organizers [invite you to support the 17th International Modelica & FMI Conference](callforsponsors). This event is the premier meeting for the cyber-physical systems modeling community, attracting over 400 experts from industry and academia. Your early commitment is valuable during the preparations — sponsor visibility begins as soon as your partnership is confirmed.
