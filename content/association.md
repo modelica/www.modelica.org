@@ -266,7 +266,6 @@ The following members have given the consent to appear publicly.
 | Gopalswamy, Swami   | [Texas A&M University](https://www.tamu.edu/)                                       |          |
 | Gräber, Manuel      |                                                                                     | LANG     |
 | Hällqvist, Robert   |                                        |   |
-| [Harman, Peter](https://github.com/harmanpa)                                 | [CAE Tech Limited](http://cae.tech)                                                 | LANG     |
 | [Haumer, Anton](http://www.oth-regensburg.de/en/faculties/electrical-engineering-and-information-technology/laboratories/electrical-machines.html) | [Technisches Büro für Elektrotechnik Haumer](http://www.haumer.at/)                 | LANG, LIB |
 | Hedberg, Daniel     |                                                                                     | LANG     |
 | Heinrich, Carsten   | [Institut für Luft- und Kältetechnik GmbH](http://www.ilkdresden.de)                | LANG     |
